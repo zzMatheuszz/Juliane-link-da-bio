@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juliane Guzzoni | Links</title>
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen text-[#383838] font-sans selection:bg-[#FFD230] selection:text-[#383838] flex flex-col items-center py-12 px-4 sm:px-6 relative" style="background-color: #F6F5F4;">
+
+  <!-- ========================================== -->
+  <!-- PLANO DE FUNDO COM A IMAGEM E GRADIENTE BEGE -->
+  <!-- ========================================== -->
+  <div class="fixed inset-0 -z-10">
+    <!-- Imagem de fundo (planodefundo) com visibilidade aumentada -->
+    <img 
+      src="imagens/planodefundo1.png" 
+      alt="Fundo Juliane Guzzoni" 
+      class="w-full h-full object-cover opacity-50 object-center"
+    >
+    <!-- Sobreposição com degradê: começa transparente no topo e funde com o bege em baixo -->
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#F6F5F4]/70 to-[#F6F5F4]"></div>
+  </div>
+
+  <!-- Contentor Principal -->
+  <div class="w-full max-w-lg space-y-12 z-10">
+
+    <!-- 1. Perfil / Cabeçalho (FOTO REINSERIDA) -->
+    <div class="flex flex-col items-center text-center space-y-4 mt-4">
+      <!-- Borda subtil à volta da foto de perfil -->
+      <div class="w-28 h-28 rounded-full bg-gradient-to-tr from-[#383838]/20 via-[#383838]/10 to-transparent p-1 shadow-[0_5_20px_rgba(56,56,56,0.05)] backdrop-blur-sm">
+        <div class="w-full h-full rounded-full bg-[#F6F5F4] flex items-center justify-center overflow-hidden">
+          
+          <!-- IMAGEM DE PERFIL (juliane) -->
+          <img 
+            src="imagens/juliane3.png" 
+            alt="Juliane Guzzoni" 
+            class="w-full h-full object-cover transition-all duration-500 object-top"
+          >
+
+        </div>
+      </div>
+      <div>
+        <h1 class="text-3xl font-bold tracking-tight text-[#383838]">Juliane Guzzoni</h1>
+        <p class="text-[#383838]/60 text-sm font-bold uppercase tracking-widest">@julianeguzzoni</p>
+      </div>
+    </div>
+
+    <!-- 2. Promessa (Copy Estratégica) -->
+    <div class="text-center px-2 space-y-8">
+      <p class="text-[#383838]/90 text-[18px] leading-relaxed font-medium">
+        Competência não compensa silêncio. Se você sabe que é capaz, mas ainda não é ouvido, o problema não é a sua inteligência:<br>
+        <strong class="text-[#383838] font-bold text-[19px]">é a forma como se comunica.</strong>
+      </p>
+
+      <p class="text-[#383838] font-semibold text-lg pt-4">
+        Conheça meus treinamentos, cursos e mentorias:
+      </p>
+    </div>
+
+    <!-- 3. Chamada de Urgência (WhatsApp) -->
+    <div class="w-full relative rounded-2xl p-px group/wa mt-2">
+      <!-- Borda subtil do cartão -->
+      <div class="absolute inset-0 rounded-2xl bg-gradient-to-b from-[#383838]/10 to-transparent transition-colors duration-500 group-hover/wa:from-[#FFD230]/50"></div>
+
+      <!-- Fundo do cartão com efeito "Glass" adaptado ao Bege -->
+      <div class="relative rounded-[15px] bg-white/60 backdrop-blur-xl border border-[#383838]/5 p-6 sm:p-8 text-center z-10 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+        
+        <!-- Círculo do WhatsApp todo em Verde -->
+        <div class="mx-auto w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center mb-5 transition-all duration-500 group-hover/wa:scale-110 shadow-[0_5px_15px_rgba(37,211,102,0.25)] group-hover/wa:shadow-[0_8px_25_rgba(37,211,102,0.5)]">
+          <!-- Ícone SVG Oficial do WhatsApp em Branco -->
+          <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.031 0C5.38 0 0 5.381 0 12.031c0 2.115.548 4.183 1.594 6.015L.15 23.4l5.493-1.442C7.425 22.9 9.688 23.46 12.03 23.46c6.65 0 12.032-5.38 12.032-12.03S18.681 0 12.031 0zm0 21.493c-1.802 0-3.565-.483-5.114-1.401l-.367-.217-3.805.998.998-3.707-.238-.378a10.027 10.027 0 0 1-1.543-5.362c0-5.558 4.521-10.078 10.079-10.078 5.557 0 10.078 4.52 10.078 10.078s-4.52 10.078-10.078 10.078zm5.525-7.551c-.302-.15-1.796-.887-2.072-.988-.276-.1-.478-.151-.68.15-.202.302-.781.988-.957 1.189-.176.202-.352.227-.654.076-1.554-.78-2.673-1.48-3.69-2.734-.26-.322-.03-.497.122-.647.136-.135.302-.352.453-.528.15-.176.201-.302.302-.503.101-.202.05-.377-.025-.528-.076-.15-.68-1.636-.931-2.24-.246-.59-.496-.51-.68-.52-.176-.01-.378-.01-.58-.01-.201 0-.528.076-.804.377-.276.302-1.056 1.032-1.056 2.516 0 1.484 1.082 2.918 1.233 3.12.15.201 2.128 3.248 5.155 4.554 2.193.946 2.923.804 3.447.68.618-.147 1.795-.733 2.046-1.442.252-.708.252-1.316.177-1.442-.076-.126-.277-.202-.579-.353z"/></svg>
+        </div>
+        
+        <h3 class="text-xl font-bold text-[#383838] mb-2 uppercase tracking-tight">Vagas Limitadas: Treinamento LIDERE</h3>
+        
+        <!-- Frase estratégica -->
+        <p class="text-[#383838] font-bold text-base mb-3 leading-snug px-4">
+          Aprenda a se comunicar com segurança diante de qualquer pessoa e em qualquer situação.
+        </p>
+        
+        <p class="text-sm text-[#383838]/80 mb-8 px-2">
+          Entre em contato para saber mais informações sobre o treinamento.
+        </p>
+        
+        <a href="https://wa.me/5544991454445?text=Ol%C3%A1%20Juliane!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20seus%20treinamentos%20e%20mentorias." target="_blank" class="w-full bg-[#FFD230] hover:bg-[#FFD230]/90 text-[#383838] group/btn font-bold py-4 px-6 rounded-xl transition-all duration-300 flex items-center justify-center shadow-[0_5px_15px_rgba(255,210,48,0.25)] hover:shadow-[0_8px_25px_rgba(255,210,48,0.4)]">
+          Garantir minha vaga 
+          <!-- Ícone de seta em SVG -->
+          <svg class="w-4 h-4 ml-2 transition-transform group-hover/btn:translate-x-1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 4. Redes Sociais -->
+    <div class="pt-8 flex items-center justify-center space-x-6 border-t border-[#383838]/10">
+      <!-- Instagram -->
+      <a href="https://instagram.com/julianeguzzoni" target="_blank" class="text-[#383838]/50 hover:text-[#383838] transition-colors p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+      </a>
+      
+      <!-- YouTube -->
+      <a href="https://youtube.com/@julianeguzzoni" target="_blank" class="text-[#383838]/50 hover:text-[#383838] transition-colors p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+      </a>
+    </div>
+
+    <!-- Rodapé Sutil -->
+    <div class="text-center pb-8">
+      <p class="text-[11px] text-[#383838]/50 uppercase tracking-widest font-bold">
+        Quando a comunicação muda, tudo se transforma.
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
